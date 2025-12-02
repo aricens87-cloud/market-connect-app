@@ -1,0 +1,4 @@
+# Infrastructure as Code
+
+This directory will contain deployment scripts, CI/CD configurations, and infrastructure definitions for deploying MarketConnect to Azure or other cloud platforms.
+
